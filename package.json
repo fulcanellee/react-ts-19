@@ -12,7 +12,7 @@
   "dependencies": {
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "text-spoiler": "0.2.3"
+    "text-spoiler": "0.2.4"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",

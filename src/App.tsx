@@ -7,8 +7,8 @@ function App() {
 
   return (
     <>
-        <div onClick={() => setRevealed((v) => !v)}>
-            <TextSpoiler in={revealed} color="lightcoral">
+        <div onClick={() => setRevealed((v) => !v)} className='spoiler'>
+            <TextSpoiler in={revealed} color="black">
                 The secret is hidden in the dots
             </TextSpoiler>
         </div>
